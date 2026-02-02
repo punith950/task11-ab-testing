@@ -1,0 +1,13 @@
+A/B Testing Final Recommendation
+
+Metric Used: Demographic Age
+Statistical Test: Independent Samples T-Test
+Significance Level (α): 0.05
+
+Result:
+The p-value was greater than 0.05, indicating no statistically significant difference
+between the control and test groups.
+
+Business Recommendation:
+The experiment did not show a meaningful difference. Future A/B tests should focus
+on behavioral or conversion-based metrics.
